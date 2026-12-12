@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold">
+<rect width="1280" height="720" fill="#fff"/>
+<rect x="520" y="170" width="240" height="390" rx="14" fill="#17181c" stroke="none" stroke-width="0"/>
+<rect x="605" y="180" width="70" height="26" rx="3" fill="#d4a017" stroke="none" stroke-width="0"/>
+<rect x="590" y="250" width="100" height="100" rx="6" fill="#3a3d44" stroke="none" stroke-width="0"/>
+<text x="640" y="297" font-size="17" text-anchor="middle" fill="#fff">ESP32</text>
+<text x="640" y="320" font-size="17" text-anchor="middle" fill="#fff">C3</text>
+<rect x="594" y="480" width="36" height="30" rx="4" fill="#c9ccd1" stroke="none" stroke-width="0"/>
+<circle cx="612" cy="495" r="9" fill="#222" stroke="none" stroke-width="0"/>
+<rect x="650" y="480" width="36" height="30" rx="4" fill="#c9ccd1" stroke="none" stroke-width="0"/>
+<circle cx="668" cy="495" r="9" fill="#222" stroke="none" stroke-width="0"/>
+<text x="612" y="530" font-size="11" text-anchor="middle" fill="#fff">BOOT</text>
+<text x="668" y="530" font-size="11" text-anchor="middle" fill="#fff">RST</text>
+<rect x="605" y="535" width="70" height="45" rx="8" fill="#c9ccd1" stroke="none" stroke-width="0"/>
+<rect x="617" y="562" width="46" height="10" rx="5" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="220" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="220" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="220" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="220" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="225" font-size="14" text-anchor="start" fill="#fff">0</text>
+<text x="724" y="225" font-size="14" text-anchor="end" fill="#fff">21</text>
+<circle cx="540" cy="262" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="262" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="262" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="262" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="267" font-size="14" text-anchor="start" fill="#fff">1</text>
+<text x="724" y="267" font-size="14" text-anchor="end" fill="#fff">20</text>
+<circle cx="540" cy="304" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="304" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="304" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="304" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="309" font-size="14" text-anchor="start" fill="#fff">2</text>
+<text x="724" y="309" font-size="14" text-anchor="end" fill="#fff">10</text>
+<circle cx="540" cy="346" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="346" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="346" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="346" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="351" font-size="14" text-anchor="start" fill="#fff">3</text>
+<text x="724" y="351" font-size="14" text-anchor="end" fill="#fff">9</text>
+<circle cx="540" cy="388" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="388" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="388" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="388" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="393" font-size="14" text-anchor="start" fill="#fff">4</text>
+<text x="724" y="393" font-size="14" text-anchor="end" fill="#fff">8</text>
+<circle cx="540" cy="430" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="430" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="430" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="430" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="435" font-size="14" text-anchor="start" fill="#fff">3.3V</text>
+<text x="724" y="435" font-size="14" text-anchor="end" fill="#fff">7</text>
+<circle cx="540" cy="472" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="472" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="472" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="472" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="477" font-size="14" text-anchor="start" fill="#fff">GND</text>
+<text x="724" y="477" font-size="14" text-anchor="end" fill="#fff">6</text>
+<circle cx="540" cy="514" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="540" cy="514" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="514" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="740" cy="514" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="556" y="519" font-size="14" text-anchor="start" fill="#fff">5V</text>
+<text x="724" y="519" font-size="14" text-anchor="end" fill="#fff">5</text>
+<rect x="930" y="200" width="220" height="340" rx="10" fill="#1d4ed8" stroke="none" stroke-width="0"/>
+<circle cx="1125" cy="225" r="12" fill="#fff" stroke="none" stroke-width="0"/>
+<circle cx="1125" cy="515" r="12" fill="#fff" stroke="none" stroke-width="0"/>
+<rect x="1045" y="330" width="70" height="70" rx="4" fill="#111" stroke="none" stroke-width="0"/>
+<text x="1080" y="370" font-size="15" text-anchor="middle" fill="#fff">6500</text>
+<text x="1080" y="455" font-size="20" text-anchor="middle" fill="#fff">MPU6500</text>
+<polyline points="540,430 480,430 480,110 885,110 885,240 950,240" fill="none" stroke="#ef1c1c" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="540,472 440,472 440,75 855,75 855,280 950,280" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="740,430 820,430 820,320 950,320" fill="none" stroke="#f5b400" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="740,472 870,472 870,360 950,360" fill="none" stroke="#12a150" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="230,388 540,388" fill="none" stroke="#8b3cf0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="230,540 390,540 390,620 805,620 805,514 740,514" fill="none" stroke="#149fe0" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="440,472 440,665 80,665 80,388 130,388" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+<polyline points="80,540 130,540" fill="none" stroke="#000" stroke-width="4" stroke-linejoin="round"/>
+<circle cx="440" cy="472" r="7" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="80" cy="540" r="7" fill="#000" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="240" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="240" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="245" font-size="14" text-anchor="start" fill="#fff">VCC</text>
+<circle cx="950" cy="280" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="280" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="285" font-size="14" text-anchor="start" fill="#fff">GND</text>
+<circle cx="950" cy="320" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="320" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="325" font-size="14" text-anchor="start" fill="#fff">SCL</text>
+<circle cx="950" cy="360" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="360" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="365" font-size="14" text-anchor="start" fill="#fff">SDA</text>
+<circle cx="950" cy="400" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="400" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="405" font-size="14" text-anchor="start" fill="#fff">XDA</text>
+<circle cx="950" cy="440" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="440" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="445" font-size="14" text-anchor="start" fill="#fff">XCL</text>
+<circle cx="950" cy="480" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="480" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="485" font-size="14" text-anchor="start" fill="#fff">AD0</text>
+<circle cx="950" cy="520" r="10" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="950" cy="520" r="4" fill="#fff" stroke="none" stroke-width="0"/>
+<text x="968" y="525" font-size="14" text-anchor="start" fill="#fff">INT</text>
+<rect x="130" y="338" width="100" height="100" rx="10" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<rect x="140" y="348" width="80" height="80" rx="6" fill="#d9d2c0" stroke="none" stroke-width="0"/>
+<circle cx="180" cy="388" r="28" fill="#222" stroke="#555" stroke-width="5"/>
+<circle cx="146" cy="354" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="146" cy="422" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="214" cy="354" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="214" cy="422" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="130" cy="388" r="6" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="230" cy="388" r="6" fill="#d4a017" stroke="none" stroke-width="0"/>
+<text x="180" y="328" font-size="15" text-anchor="middle" fill="#111">B1 (Left click)</text>
+<rect x="130" y="490" width="100" height="100" rx="10" fill="#1b1b1b" stroke="none" stroke-width="0"/>
+<rect x="140" y="500" width="80" height="80" rx="6" fill="#d9d2c0" stroke="none" stroke-width="0"/>
+<circle cx="180" cy="540" r="28" fill="#222" stroke="#555" stroke-width="5"/>
+<circle cx="146" cy="506" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="146" cy="574" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="214" cy="506" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="214" cy="574" r="4" fill="#555" stroke="none" stroke-width="0"/>
+<circle cx="130" cy="540" r="6" fill="#d4a017" stroke="none" stroke-width="0"/>
+<circle cx="230" cy="540" r="6" fill="#d4a017" stroke="none" stroke-width="0"/>
+<text x="180" y="480" font-size="15" text-anchor="middle" fill="#111">B2 (Right click)</text>
+</svg>
